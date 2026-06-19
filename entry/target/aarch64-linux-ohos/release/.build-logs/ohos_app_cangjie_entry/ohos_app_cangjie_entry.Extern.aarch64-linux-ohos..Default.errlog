@@ -1,0 +1,21 @@
+[33mwarning[0m: unreachable expression
+  [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/Extern/extern.cj:69:50:
+   [36m| [0m
+[36m69[0m [36m| [0m    while (ourSize >= 0 && enclosingSize >= 0 && equals(trace[ourSize], enclosingTrace[enclosingSize])) {[0m
+   [36m| [0m                                                 [33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ unreachable expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable block in 'while' expression
+  [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/Extern/extern.cj:69:105:
+   [36m| [0m
+[36m69[0m [36m| [0m      while (ourSize >= 0 && enclosingSize >= 0 && equals(trace[ourSize], enclosingTrace[enclosingSize])) {[0m
+   [36m| [0m [33m_[0m[33m________________________________________________________________________________________________________^[0m
+[36m70[0m [36m| [0m[33m|[0m         ourSize--[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m72[0m [36m| [0m[33m|[0m     }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m____^ unreachable block in 'while' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+2 warnings generated, 2 warnings printed.

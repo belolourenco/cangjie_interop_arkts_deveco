@@ -1,0 +1,38 @@
+{
+  "packageInformation": {
+    "ohos_app_cangjie_entry.ArkTSRuntime": {
+      "rootPackageName": "ohos_app_cangjie_entry",
+      "fileNameHash": "-7221263057272729653",
+      "timeStamp": 1778681102,
+      "isBuilt": false,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "ohos_app_cangjie_entry.DummyRuntime": {
+      "rootPackageName": "ohos_app_cangjie_entry",
+      "fileNameHash": "-1498361073028851301",
+      "timeStamp": 1778596532,
+      "isBuilt": false,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "ohos_app_cangjie_entry.Extern": {
+      "rootPackageName": "ohos_app_cangjie_entry",
+      "fileNameHash": "-448699492435814200",
+      "timeStamp": 1778594719,
+      "isBuilt": false,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "ohos_app_cangjie_entry": {
+      "rootPackageName": "ohos_app_cangjie_entry",
+      "fileNameHash": "815558078166792166",
+      "timeStamp": 1778684795,
+      "isBuilt": false,
+      "exeName": "",
+      "hasSubPkgs": true
+    }
+  },
+  "jsonHash": "4983303337098065745",
+  "rootPackageName": "ohos_app_cangjie_entry"
+}

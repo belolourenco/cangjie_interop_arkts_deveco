@@ -1,0 +1,9 @@
+[33mwarning[0m: unused variable:'expr'
+  [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/ArkTSRuntime/arkTSRuntime.cj:96:29:
+   [36m| [0m
+[36m96[0m [36m| [0m    public static func eval(expr: Expr): Handle {[0m
+   [36m| [0m                            [33m^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+1 warning generated, 1 warning printed.

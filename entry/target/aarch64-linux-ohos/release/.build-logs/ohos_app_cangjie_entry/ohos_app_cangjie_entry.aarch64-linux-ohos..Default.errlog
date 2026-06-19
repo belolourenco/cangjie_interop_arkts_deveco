@@ -1,0 +1,81 @@
+[33mwarning[0m: unused import 'ohos.ark_interop.JSRuntime'
+  [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:14:1:
+   [36m| [0m
+[36m14[0m [36m| [0mimport ohos.ark_interop.JSRuntime[0m
+   [36m| [0m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ unused import[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int8'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:145:13:
+    [36m| [0m
+[36m145[0m [36m| [0m        let fourty_two_int8 : Int8 = ArkTSRuntime.fromExtern<Int8>(arkTs_fourty_two_from_int32.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int16'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:154:13:
+    [36m| [0m
+[36m154[0m [36m| [0m        let fourty_two_int16 : Int16 = ArkTSRuntime.fromExtern<Int16>(arkTs_fourty_two_from_int32.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int8'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:201:13:
+    [36m| [0m
+[36m201[0m [36m| [0m        let fourty_two_int8 : Int8 = ArkTSRuntime.fromExtern<Int8>(arkTs_fourty_two_from_int64.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int16'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:210:13:
+    [36m| [0m
+[36m210[0m [36m| [0m        let fourty_two_int16 : Int16 = ArkTSRuntime.fromExtern<Int16>(arkTs_fourty_two_from_int64.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int32'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:219:13:
+    [36m| [0m
+[36m219[0m [36m| [0m        let fourty_two_int32 : Int32 = ArkTSRuntime.fromExtern<Int32>(arkTs_fourty_two_from_int64.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int8'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:261:13:
+    [36m| [0m
+[36m261[0m [36m| [0m        let fourty_two_int8 : Int8 = ArkTSRuntime.fromExtern<Int8>(arkTs_fourty_two_from_bigInt.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int16'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:270:13:
+    [36m| [0m
+[36m270[0m [36m| [0m        let fourty_two_int16 : Int16 = ArkTSRuntime.fromExtern<Int16>(arkTs_fourty_two_from_bigInt.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int32'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:279:13:
+    [36m| [0m
+[36m279[0m [36m| [0m        let fourty_two_int32 : Int32 = ArkTSRuntime.fromExtern<Int32>(arkTs_fourty_two_from_bigInt.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'fourty_two_int64'
+   [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/index.cj:288:13:
+    [36m| [0m
+[36m288[0m [36m| [0m        let fourty_two_int64 : Int64 = ArkTSRuntime.fromExtern<Int64>(arkTs_fourty_two_from_bigInt.handle)[0m
+    [36m| [0m            [33m^^^^^^^^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+10 warnings generated, 10 warnings printed.

@@ -1,0 +1,96 @@
+[33mwarning[0m: unreachable expression
+  [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/Extern/extern.cj:69:50:
+   [36m| [0m
+[36m69[0m [36m| [0m    while (ourSize >= 0 && enclosingSize >= 0 && equals(trace[ourSize], enclosingTrace[enclosingSize])) {[0m
+   [36m| [0m                                                 [33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ unreachable expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable block in 'while' expression
+  [36m==>[0m /Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/src/main/cangjie/Extern/extern.cj:69:105:
+   [36m| [0m
+[36m69[0m [36m| [0m      while (ourSize >= 0 && enclosingSize >= 0 && equals(trace[ourSize], enclosingTrace[enclosingSize])) {[0m
+   [36m| [0m [33m_[0m[33m________________________________________________________________________________________________________^[0m
+[36m70[0m [36m| [0m[33m|[0m         ourSize--[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m72[0m [36m| [0m[33m|[0m     }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m____^ unreachable block in 'while' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+2 warnings generated, 2 warnings printed.
+ld64.lld: error: library not found for -lohos.hilog
+ld64.lld: error: library not found for -lohos.business_exception
+ld64.lld: error: library not found for -lohos.labels
+ld64.lld: error: library not found for -lSystem
+ld64.lld: error: undefined symbol: ___stack_chk_fail
+>>> referenced by section.cpp:0 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:0)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x314)
+>>> referenced by section.cpp:0 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:0)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol __ZL22InitSectionInformationPK14mach_header_64+0x37c)
+
+ld64.lld: error: undefined symbol: ___stack_chk_guard
+>>> referenced by section.cpp:198 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:198)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x2f0)
+>>> referenced by section.cpp:198 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:198)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x2ec)
+>>> referenced by section.cpp:150 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:150)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x18)
+>>> referenced 5 more times
+
+ld64.lld: error: undefined symbol: __dyld_get_image_header
+>>> referenced by section.cpp:170 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:170)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x90)
+
+ld64.lld: error: undefined symbol: ___assert_rtn
+>>> referenced by section.cpp:169 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:169)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x88)
+
+ld64.lld: error: undefined symbol: _strcmp
+>>> referenced by section.cpp:162 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:162)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x58)
+
+ld64.lld: error: undefined symbol: __dyld_get_image_name
+>>> referenced by section.cpp:161 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:161)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x50)
+
+ld64.lld: error: undefined symbol: __dyld_image_count
+>>> referenced by section.cpp:158 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:158)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x38)
+
+ld64.lld: error: undefined symbol: _dladdr
+>>> referenced by section.cpp:154 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:154)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol _InitData+0x30)
+
+ld64.lld: error: undefined symbol: _getsectiondata
+>>> referenced by section.cpp:144 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:144)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol __ZL22InitSectionInformationPK14mach_header_64+0x338)
+>>> referenced by section.cpp:140 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:140)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol __ZL22InitSectionInformationPK14mach_header_64+0x314)
+>>> referenced by section.cpp:139 (/opt/ohcangjie/source/cangjie_runtime/runtime/src/os/Macos/section.cpp:139)
+>>>               /Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o:(symbol __ZL22InitSectionInformationPK14mach_header_64+0x2f0)
+>>> referenced 19 more times
+
+ld64.lld: error: undefined symbol: __CGP10ohos.hilogilHv
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CGP29ohos_app_cangjie_entry.ExternflHv+0x34)
+
+ld64.lld: error: undefined symbol: _memset
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CN29ohos_app_cangjie_entry.Extern15printStackTraceHCNat9ExceptionE+0x63c)
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CN29ohos_app_cangjie_entry.Extern15printStackTraceHCNat9ExceptionE+0x628)
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CN29ohos_app_cangjie_entry.Extern15printStackTraceHCNat9ExceptionE+0x614)
+>>> referenced 12 more times
+
+ld64.lld: error: undefined symbol: __CN10ohos.hilog5Hilog4infoHjRNat6StringEY3_RNat5ArrayIY3_E
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CN29ohos_app_cangjie_entry.Extern5mylogHCNat8ToStringE+0x168)
+
+ld64.lld: error: undefined symbol: _ohos.hilog:Hilog.ti
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CN29ohos_app_cangjie_entry.Extern5mylogHCNat8ToStringE+0x154)
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CN29ohos_app_cangjie_entry.Extern5mylogHCNat8ToStringE+0x150)
+
+ld64.lld: error: undefined symbol: __CGP10ohos.hilogifHv
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CGP29ohos_app_cangjie_entry.ExternifHv+0x34)
+
+ld64.lld: error: undefined symbol: __CGP10ohos.hilogiiHv
+>>> referenced by /private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o:(symbol __CGP29ohos_app_cangjie_entry.ExternfiHv+0x34)
+[31merror[0m: '/Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/third_party/llvm/bin/ld64.lld' '-o' '/Users/claudio/cangjie_interop_architecture/examples/prototype_deveco_1/CangjieInterop/entry/target/release/ohos_app_cangjie_entry/libohos_app_cangjie_entry.Extern.dylib' '-dylib' '-arch' 'arm64' '-platform_version' 'macos' '12.0.0' '12' '-syslibroot' '/' '-L/Users/claudio/.cangjie-sdk/6.1/cangjie/api/lib/linux_ohos_aarch64_cjnative/ohos' '-L/Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/runtime/lib/darwin_aarch64_cjnative' '-L/Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative' '/Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/section.o' '/Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/cjstart.o' '/private/var/folders/2l/j3w326w952ndfblf5bfc7rrh0000gn/T/cangjie-tmp-27ooxgMlSME-deb43ae7/ohos_app_cangjie_entry.Extern.o' '-lohos.hilog' '-lohos.business_exception' '-lohos.labels' '-rpath' '@executable_path/../../../sdk/cangjie/build-tools/runtime/lib/darwin_aarch64_cjnative' '-rpath' '@executable_path/../../../sdk/cangjie/api/lib/darwin_aarch64_cjnative/kit' '-rpath' '@executable_path/../../../sdk/cangjie/api/lib/darwin_aarch64_cjnative/ohos' '-rpath' '@executable_path/../../../sdk/cangjie/api/macro/ohos' '-rpath' '@executable_path/module/cj_sdk_libraries' '-lcangjie-std-collection' '-lcangjie-std-core' '-lcangjie-std-math' '-lcangjie-std-collection' '-lcangjie-runtime' '-lboundscheck' '-lSystem' '/Users/claudio/.cangjie-sdk/6.1/cangjie/build-tools/lib/darwin_aarch64_cjnative/libclang_rt.osx.a' : command failed (use -V to see invocation)
+Error: failed to compile package `ohos_app_cangjie_entry.Extern`, return code is 1
